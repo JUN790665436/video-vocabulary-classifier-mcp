@@ -1,0 +1,4 @@
+mcp>=2.4,<3
+rapidocr_onnxruntime>=1.2.3
+Pillow>=10
+yt-dlp>=2026.12.12
